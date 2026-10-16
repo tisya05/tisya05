@@ -10,7 +10,6 @@
 ## Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tisya-singh/)
-[![TEDx Talk](https://img.shields.io/badge/TEDx%20Talk-E62B1E?style=flat&logo=ted&logoColor=white)](https://www.youtube.com/watch?v=iyQIWiR-JIw)
 
 ## 🚀 Things I've Built:
 
