@@ -2,7 +2,7 @@
 
 - 🔭 I'm a junior at UMass Amherst studying Honors Computer Science & Mathematics. I'm an Undergraduate Researcher at the [UMass AI Security Lab](https://github.com/umass-aisec) and was previously a SWE Intern at Nexthop AI and an ML Intern at Ramen.
 - 🌱 I'm interested in AI & LLM security, adversarial ML, multi-agent systems, and robotics & simulation. Right now I'm studying how AI agents collude, cooperate, and fall apart when they work together.
-- 🏆 3x hackathon winner: Best Overall at Hack Knight 2026, two prizes at DivHacks 2026, and Best UI/UX at HackUMass 2024.
+- 🏆 4x hackathon winner: Best Overall at Hack Knight 2026, two prizes at DivHacks 2026, special recognition at LA Hacks, and Best UI/UX at HackUMass 2024.
 - 💜 President of [Women in CyberSecurity](https://www.wicys.org/) @ UMass and Head TA for CS 160.
 - ⚡ Fun fact: I'm a TEDx speaker, published author, and trained dancer!
 - 💬 Feel free to reach out at: [tisyasingh@umass.edu](mailto:tisyasingh@umass.edu)
